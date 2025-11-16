@@ -1,0 +1,255 @@
+[
+  {
+    "endpoint": "/health",
+    "method": "GET",
+    "scenario": "Health check",
+    "expectedStatus": 200,
+    "actualStatus": 200,
+    "responseTime": 20,
+    "passed": true
+  },
+  {
+    "endpoint": "/auth/register",
+    "method": "POST",
+    "scenario": "Valid registration",
+    "expectedStatus": 201,
+    "actualStatus": 201,
+    "responseTime": 162,
+    "passed": true
+  },
+  {
+    "endpoint": "/auth/register",
+    "method": "POST",
+    "scenario": "Duplicate email",
+    "expectedStatus": 400,
+    "actualStatus": 400,
+    "responseTime": 24,
+    "passed": true,
+    "error": "Request failed with status code 400"
+  },
+  {
+    "endpoint": "/auth/register",
+    "method": "POST",
+    "scenario": "Missing fields",
+    "expectedStatus": 400,
+    "actualStatus": 400,
+    "responseTime": 1,
+    "passed": true,
+    "error": "Request failed with status code 400"
+  },
+  {
+    "endpoint": "/auth/login",
+    "method": "POST",
+    "scenario": "Valid credentials",
+    "expectedStatus": 200,
+    "actualStatus": 200,
+    "responseTime": 52,
+    "passed": true
+  },
+  {
+    "endpoint": "/auth/login",
+    "method": "POST",
+    "scenario": "Invalid credentials",
+    "expectedStatus": 401,
+    "actualStatus": 401,
+    "responseTime": 12,
+    "passed": true,
+    "error": "Request failed with status code 401"
+  },
+  {
+    "endpoint": "/auth/me",
+    "method": "GET",
+    "scenario": "Get current user",
+    "expectedStatus": 200,
+    "actualStatus": 200,
+    "responseTime": 3,
+    "passed": true
+  },
+  {
+    "endpoint": "/products",
+    "method": "GET",
+    "scenario": "Get all products",
+    "expectedStatus": 200,
+    "actualStatus": 200,
+    "responseTime": 2,
+    "passed": true
+  },
+  {
+    "endpoint": "/products",
+    "method": "GET",
+    "scenario": "Pagination",
+    "expectedStatus": 200,
+    "actualStatus": 200,
+    "responseTime": 1,
+    "passed": true
+  },
+  {
+    "endpoint": "/products",
+    "method": "GET",
+    "scenario": "Category filter",
+    "expectedStatus": 200,
+    "actualStatus": 200,
+    "responseTime": 3,
+    "passed": true
+  },
+  {
+    "endpoint": "/products/:id",
+    "method": "GET",
+    "scenario": "Valid product ID",
+    "expectedStatus": 200,
+    "actualStatus": 200,
+    "responseTime": 2,
+    "passed": true
+  },
+  {
+    "endpoint": "/products/:id",
+    "method": "GET",
+    "scenario": "Non-existent product ID",
+    "expectedStatus": 404,
+    "actualStatus": 404,
+    "responseTime": 1,
+    "passed": true,
+    "error": "Request failed with status code 404"
+  },
+  {
+    "endpoint": "/search",
+    "method": "GET",
+    "scenario": "Valid search query",
+    "expectedStatus": 200,
+    "actualStatus": 200,
+    "responseTime": 8,
+    "passed": true
+  },
+  {
+    "endpoint": "/search",
+    "method": "GET",
+    "scenario": "Empty query",
+    "expectedStatus": 400,
+    "actualStatus": 400,
+    "responseTime": 1,
+    "passed": true,
+    "error": "Request failed with status code 400"
+  },
+  {
+    "endpoint": "/search",
+    "method": "GET",
+    "scenario": "Missing query",
+    "expectedStatus": 400,
+    "actualStatus": 400,
+    "responseTime": 0,
+    "passed": true,
+    "error": "Request failed with status code 400"
+  },
+  {
+    "endpoint": "/interactions",
+    "method": "POST",
+    "scenario": "Create view interaction",
+    "expectedStatus": 200,
+    "actualStatus": 200,
+    "responseTime": 3,
+    "passed": true
+  },
+  {
+    "endpoint": "/interactions",
+    "method": "POST",
+    "scenario": "Create like interaction",
+    "expectedStatus": 200,
+    "actualStatus": 200,
+    "responseTime": 2,
+    "passed": true
+  },
+  {
+    "endpoint": "/interactions",
+    "method": "POST",
+    "scenario": "Create rating interaction",
+    "expectedStatus": 200,
+    "actualStatus": 200,
+    "responseTime": 2,
+    "passed": true
+  },
+  {
+    "endpoint": "/interactions",
+    "method": "POST",
+    "scenario": "Invalid interaction type",
+    "expectedStatus": 400,
+    "actualStatus": 400,
+    "responseTime": 1,
+    "passed": true,
+    "error": "Request failed with status code 400"
+  },
+  {
+    "endpoint": "/interactions",
+    "method": "POST",
+    "scenario": "Invalid product ID",
+    "expectedStatus": 404,
+    "actualStatus": 404,
+    "responseTime": 2,
+    "passed": true,
+    "error": "Request failed with status code 404"
+  },
+  {
+    "endpoint": "/interactions/me",
+    "method": "GET",
+    "scenario": "Get user interactions",
+    "expectedStatus": 200,
+    "actualStatus": 200,
+    "responseTime": 4,
+    "passed": true
+  },
+  {
+    "endpoint": "/interactions/me",
+    "method": "GET",
+    "scenario": "Filter interactions by type",
+    "expectedStatus": 200,
+    "actualStatus": 200,
+    "responseTime": 7,
+    "passed": true
+  },
+  {
+    "endpoint": "/recommendations/me",
+    "method": "GET",
+    "scenario": "Get recommendations",
+    "expectedStatus": 200,
+    "actualStatus": 200,
+    "responseTime": 7,
+    "passed": true
+  },
+  {
+    "endpoint": "/recommendations/me",
+    "method": "GET",
+    "scenario": "Get recommendations with limit",
+    "expectedStatus": 200,
+    "actualStatus": 200,
+    "responseTime": 5,
+    "passed": true
+  },
+  {
+    "endpoint": "/users/me",
+    "method": "PUT",
+    "scenario": "Update profile",
+    "expectedStatus": 200,
+    "actualStatus": 200,
+    "responseTime": 9,
+    "passed": true
+  },
+  {
+    "endpoint": "/auth/me",
+    "method": "GET",
+    "scenario": "Unauthorized access",
+    "expectedStatus": 401,
+    "actualStatus": 401,
+    "responseTime": 1,
+    "passed": true,
+    "error": "Request failed with status code 401"
+  },
+  {
+    "endpoint": "/interactions/me",
+    "method": "GET",
+    "scenario": "Unauthorized access",
+    "expectedStatus": 401,
+    "actualStatus": 401,
+    "responseTime": 0,
+    "passed": true,
+    "error": "Request failed with status code 401"
+  }
+]

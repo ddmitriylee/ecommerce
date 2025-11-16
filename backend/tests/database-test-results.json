@@ -1,0 +1,104 @@
+[
+  {
+    "test": "Unique email constraint",
+    "passed": true,
+    "message": "Passed",
+    "duration": 19
+  },
+  {
+    "test": "Required fields validation - User",
+    "passed": true,
+    "message": "Passed",
+    "duration": 0
+  },
+  {
+    "test": "Required fields validation - Product",
+    "passed": true,
+    "message": "Passed",
+    "duration": 1
+  },
+  {
+    "test": "Interaction with valid references",
+    "passed": true,
+    "message": "Passed",
+    "duration": 14
+  },
+  {
+    "test": "Interaction with invalid productId",
+    "passed": true,
+    "message": "Passed",
+    "duration": 1
+  },
+  {
+    "test": "Rating validation - valid rating",
+    "passed": true,
+    "message": "Passed",
+    "duration": 2
+  },
+  {
+    "test": "Rating validation - invalid rating value",
+    "passed": true,
+    "message": "Passed",
+    "duration": 1
+  },
+  {
+    "test": "User email unique index exists",
+    "passed": true,
+    "message": "Passed",
+    "duration": 0
+  },
+  {
+    "test": "Product text index exists",
+    "passed": false,
+    "message": "Text index not found",
+    "duration": 0
+  },
+  {
+    "test": "Product category index exists",
+    "passed": true,
+    "message": "Passed",
+    "duration": 0
+  },
+  {
+    "test": "Interaction userId + createdAt index exists",
+    "passed": false,
+    "message": "userId + createdAt compound index not found",
+    "duration": 0
+  },
+  {
+    "test": "Interaction productId index exists",
+    "passed": true,
+    "message": "Passed",
+    "duration": 0
+  },
+  {
+    "test": "Product search query performance",
+    "passed": true,
+    "message": "Passed",
+    "duration": 2
+  },
+  {
+    "test": "User interactions query performance",
+    "passed": true,
+    "message": "Passed",
+    "duration": 2
+  },
+  {
+    "test": "Product pagination query performance",
+    "passed": true,
+    "message": "Passed",
+    "duration": 1
+  },
+  {
+    "test": "Recommendations aggregation performance",
+    "passed": true,
+    "message": "Passed",
+    "duration": 7
+  },
+  {
+    "test": "User deletion cascades to interactions",
+    "passed": true,
+    "message": "Passed",
+    "duration": 18
+  }
+]
